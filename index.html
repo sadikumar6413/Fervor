@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fervor helps you turn your passion into progress with AI-powered personalized roadmaps.">
+  <meta name="keywords" content="AI roadmap, personal growth, goal tracking, passion, progress">
+  <meta name="author" content="Abubakar Umar">
+  <meta name="theme-color" content="#7C3AED">
+
+  <title>Fervor — Turn Your Passion Into Progress</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" aria-label="Fervor Home">
+        <span class="logo-icon" aria-hidden="true">&#x1F9E0;</span>
+        <span class="logo-text">Fervor</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links" role="menubar">
+        <li role="none"><a href="#home" class="nav-link active" role="menuitem">Home</a></li>
+        <li role="none"><a href="#features" class="nav-link" role="menuitem">Features</a></li>
+        <li role="none"><a href="#how-it-works" class="nav-link" role="menuitem">How It Works</a></li>
+        <li role="none"><a href="#faq" class="nav-link" role="menuitem">FAQ</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light mode" type="button">
+          <i data-lucide="moon" class="icon-dark" aria-hidden="true"></i>
+          <i data-lucide="sun" class="icon-light" aria-hidden="true"></i>
+        </button>
+        <a href="loading.html" class="btn btn-primary btn-nav">Get Started</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" type="button">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu-overlay" id="mobile-overlay" aria-hidden="true"></div>
+
+  <section class="hero" id="home" aria-labelledby="hero-heading">
+    <div class="hero-container">
+      <div class="hero-content">
+        <span class="hero-badge">Powered by AI</span>
+        <h1 id="hero-heading" class="hero-title">Turn Your Passion<br>Into Progress.</h1>
+        <p class="hero-description">
+          Fervor creates personalized AI roadmaps that help you stay focused, motivated,
+          and consistent while pursuing your goals. Whether you're learning to code, building
+          a business, or mastering a craft — your journey starts here.
+        </p>
+        <div class="hero-buttons">
+          <a href="loading.html" class="btn btn-primary btn-lg">
+            <i data-lucide="rocket" aria-hidden="true"></i>
+            Get Started
+          </a>
+          <a href="#how-it-works" class="btn btn-secondary btn-lg">
+            <i data-lucide="play-circle" aria-hidden="true"></i>
+            View Demo
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="mockup-card" aria-label="Application dashboard preview">
+          <div class="mockup-header">
+            <div class="mockup-dots">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <span class="mockup-title">Fervor Dashboard</span>
+          </div>
+
+          <div class="mockup-body">
+            <div class="mockup-goal">
+              <span class="mockup-goal-label">Goal</span>
+              <span class="mockup-goal-text">Become a Full Stack Developer</span>
+            </div>
+
+            <div class="mockup-progress-section">
+              <div class="mockup-progress-header">
+                <span class="mockup-section-title">Weekly Progress</span>
+                <span class="mockup-progress-percent">68%</span>
+              </div>
+              <div class="mockup-progress-bar">
+                <div class="mockup-progress-fill" style="width: 68%"></div>
+              </div>
+            </div>
+
+            <div class="mockup-tasks">
+              <span class="mockup-section-title">Upcoming Tasks</span>
+              <ul class="mockup-task-list">
+                <li class="mockup-task">
+                  <span class="mockup-task-check" aria-hidden="true">&#10003;</span>
+                  <span>Complete React fundamentals</span>
+                </li>
+                <li class="mockup-task">
+                  <span class="mockup-task-check" aria-hidden="true">&#10003;</span>
+                  <span>Build portfolio project</span>
+                </li>
+                <li class="mockup-task mockup-task-pending">
+                  <span class="mockup-task-dot" aria-hidden="true"></span>
+                  <span>Learn Node.js basics</span>
+                </li>
+                <li class="mockup-task mockup-task-pending">
+                  <span class="mockup-task-dot" aria-hidden="true"></span>
+                  <span>Practice REST APIs</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mockup-quote">
+              <i data-lucide="quote" aria-hidden="true"></i>
+              <p>"The only way to do great work is to love what you do." — Steve Jobs</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="trusted-section" aria-labelledby="trusted-heading">
+    <div class="container">
+      <p id="trusted-heading" class="trusted-label">Trusted by passionate people everywhere</p>
+      <div class="trusted-grid">
+        <div class="trusted-card">
+          <i data-lucide="graduation-cap" aria-hidden="true"></i>
+          <span>Students</span>
+        </div>
+        <div class="trusted-card">
+          <i data-lucide="code-2" aria-hidden="true"></i>
+          <span>Developers</span>
+        </div>
+        <div class="trusted-card">
+          <i data-lucide="palette" aria-hidden="true"></i>
+          <span>Creators</span>
+        </div>
+        <div class="trusted-card">
+          <i data-lucide="briefcase" aria-hidden="true"></i>
+          <span>Entrepreneurs</span>
+        </div>
+        <div class="trusted-card">
+          <i data-lucide="book-open" aria-hidden="true"></i>
+          <span>Lifelong Learners</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features-section" id="features" aria-labelledby="features-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Features</span>
+        <h2 id="features-heading" class="section-title">Everything you need to succeed</h2>
+        <p class="section-subtitle">Powerful tools designed to keep you on track and motivated every step of the way.</p>
+      </div>
+
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-icon">
+            <i data-lucide="map" aria-hidden="true"></i>
+          </div>
+          <h3 class="feature-title">AI Roadmaps</h3>
+          <p class="feature-description">Get a personalized, step-by-step roadmap generated by AI based on your unique goals and current skill level.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">
+            <i data-lucide="bar-chart-3" aria-hidden="true"></i>
+          </div>
+          <h3 class="feature-title">Progress Tracking</h3>
+          <p class="feature-description">Visualize your growth with intuitive charts and milestones that keep you accountable and motivated.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">
+            <i data-lucide="sparkles" aria-hidden="true"></i>
+          </div>
+          <h3 class="feature-title">Daily Motivation</h3>
+          <p class="feature-description">Start every day with curated motivational quotes and reminders that reignite your passion.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">
+            <i data-lucide="wifi-off" aria-hidden="true"></i>
+          </div>
+          <h3 class="feature-title">Offline Progress</h3>
+          <p class="feature-description">Log your progress even without an internet connection. Your data syncs seamlessly when you're back online.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">
+            <i data-lucide="moon" aria-hidden="true"></i>
+          </div>
+          <h3 class="feature-title">Dark &amp; Light Mode</h3>
+          <p class="feature-description">Choose the theme that suits your environment. Switch effortlessly between dark and light modes.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">
+            <i data-lucide="trending-up" aria-hidden="true"></i>
+          </div>
+          <h3 class="feature-title">Personal Growth</h3>
+          <p class="feature-description">Track not just skills, but personal development. Build habits, consistency, and a growth mindset.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="how-section" id="how-it-works" aria-labelledby="how-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">How It Works</span>
+        <h2 id="how-heading" class="section-title">Three simple steps to get started</h2>
+        <p class="section-subtitle">Getting started with Fervor is quick and easy. No complicated setup required.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step-connector" aria-hidden="true">
+          <div class="connector-line"></div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">1</div>
+          <div class="step-card">
+            <div class="step-icon">
+              <i data-lucide="message-square" aria-hidden="true"></i>
+            </div>
+            <h3 class="step-title">Tell Fervor About Your Passion</h3>
+            <p class="step-description">Answer a few questions about what drives you, your current level, and where you want to be.</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">2</div>
+          <div class="step-card">
+            <div class="step-icon">
+              <i data-lucide="cpu" aria-hidden="true"></i>
+            </div>
+            <h3 class="step-title">Receive a Personalized AI Roadmap</h3>
+            <p class="step-description">Our AI crafts a customized step-by-step plan tailored specifically to your goals and pace.</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-number">3</div>
+          <div class="step-card">
+            <div class="step-icon">
+              <i data-lucide="trophy" aria-hidden="true"></i>
+            </div>
+            <h3 class="step-title">Track Progress &amp; Achieve Your Goals</h3>
+            <p class="step-description">Follow your roadmap, mark milestones, and watch yourself grow into the person you want to become.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="why-section" id="why" aria-labelledby="why-heading">
+    <div class="container">
+      <div class="why-grid">
+        <div class="why-visual">
+          <div class="why-illustration" aria-hidden="true">
+            <div class="illustration-circle illustration-circle-1"></div>
+            <div class="illustration-circle illustration-circle-2"></div>
+            <div class="illustration-circle illustration-circle-3"></div>
+            <div class="illustration-center">
+              <i data-lucide="flame" aria-hidden="true"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="why-content">
+          <span class="section-badge">Why Fervor</span>
+          <h2 id="why-heading" class="section-title">Built for people who refuse to settle</h2>
+          <ul class="why-list">
+            <li class="why-list-item">
+              <i data-lucide="check-circle" aria-hidden="true"></i>
+              <span>AI-powered personalization that adapts to your learning style and pace</span>
+            </li>
+            <li class="why-list-item">
+              <i data-lucide="check-circle" aria-hidden="true"></i>
+              <span>Clean, distraction-free interface designed for focus and clarity</span>
+            </li>
+            <li class="why-list-item">
+              <i data-lucide="check-circle" aria-hidden="true"></i>
+              <span>Progress analytics that give you real insight into your growth</span>
+            </li>
+            <li class="why-list-item">
+              <i data-lucide="check-circle" aria-hidden="true"></i>
+              <span>Motivation system that keeps you consistent even on tough days</span>
+            </li>
+            <li class="why-list-item">
+              <i data-lucide="check-circle" aria-hidden="true"></i>
+              <span>Works offline so you never lose momentum</span>
+            </li>
+            <li class="why-list-item">
+              <i data-lucide="check-circle" aria-hidden="true"></i>
+              <span>Built with privacy in mind — your data stays yours</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq-section" id="faq" aria-labelledby="faq-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">FAQ</span>
+        <h2 id="faq-heading" class="section-title">Frequently asked questions</h2>
+        <p class="section-subtitle">Everything you need to know about Fervor.</p>
+      </div>
+
+      <div class="faq-list" role="list">
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" type="button">
+            <span>What is Fervor?</span>
+            <i data-lucide="plus" class="faq-icon" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" role="region" aria-hidden="true">
+            <p>Fervor is an AI-powered platform that creates personalized learning roadmaps to help you turn your passions and goals into achievable plans. It provides step-by-step guidance, progress tracking, and daily motivation to keep you on track.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" type="button">
+            <span>Is it free?</span>
+            <i data-lucide="plus" class="faq-icon" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" role="region" aria-hidden="true">
+            <p>Fervor offers a generous free tier that includes one AI roadmap, basic progress tracking, and daily motivation. Premium features like multiple roadmaps, advanced analytics, and priority support are available with our Pro plan.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" type="button">
+            <span>Does it require internet?</span>
+            <i data-lucide="plus" class="faq-icon" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" role="region" aria-hidden="true">
+            <p>Generating your AI roadmap requires an internet connection. However, once created, you can view your roadmap, log progress, and access saved content offline. Everything syncs automatically when you reconnect.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" type="button">
+            <span>Can I save my roadmap?</span>
+            <i data-lucide="plus" class="faq-icon" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" role="region" aria-hidden="true">
+            <p>Yes! Your roadmaps are automatically saved to your account. You can access them anytime, update your progress, and even regenerate or adjust your roadmap as your goals evolve.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" type="button">
+            <span>How does AI generate plans?</span>
+            <i data-lucide="plus" class="faq-icon" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" role="region" aria-hidden="true">
+            <p>Fervor uses advanced AI models to analyze your goals, current skill level, available time, and preferred learning style. It then generates a structured, step-by-step roadmap with milestones, resources, and estimated timelines tailored specifically for you.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section" id="cta" aria-labelledby="cta-heading">
+    <div class="container">
+      <div class="cta-card">
+        <div class="cta-bg" aria-hidden="true">
+          <div class="cta-orb cta-orb-1"></div>
+          <div class="cta-orb cta-orb-2"></div>
+        </div>
+        <div class="cta-content">
+          <h2 id="cta-heading" class="cta-title">Ready to turn your passion into progress?</h2>
+          <p class="cta-description">Join thousands of people who are already building their future with Fervor. Your personalized AI roadmap is just one click away.</p>
+          <a href="loading.html" class="btn btn-accent btn-lg">
+            <i data-lucide="rocket" aria-hidden="true"></i>
+            Start Your Journey
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo" aria-label="Fervor Home">
+            <span class="logo-icon" aria-hidden="true">&#x1F9E0;</span>
+            <span class="logo-text">Fervor</span>
+          </a>
+          <p class="footer-tagline">Turn your passion into progress with AI-powered roadmaps.</p>
+        </div>
+
+        <div class="footer-links">
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h3 class="footer-heading">Legal</h3>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-social">
+          <h3 class="footer-heading">Connect</h3>
+          <div class="social-icons">
+            <a href="#" class="social-link" aria-label="Follow us on Twitter">
+              <i data-lucide="twitter" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="Follow us on GitHub">
+              <i data-lucide="github" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="Follow us on LinkedIn">
+              <i data-lucide="linkedin" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="Follow us on Instagram">
+              <i data-lucide="instagram" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Abubakar Umar. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top" type="button">
+    <i data-lucide="chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

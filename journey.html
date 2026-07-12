@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Start your personalized journey with Fervor — AI-powered roadmaps for your goals.">
+  <meta name="author" content="Abubakar Umar">
+  <meta name="theme-color" content="#7C3AED">
+
+  <title>Fervor — Your Journey</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/journey.css">
+</head>
+<body>
+
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo" aria-label="Fervor Home">
+        <span class="logo-icon" aria-hidden="true">&#x1F9E0;</span>
+        <span class="logo-text">Fervor</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links" role="menubar">
+        <li role="none"><a href="index.html" class="nav-link" role="menuitem">Home</a></li>
+        <li role="none"><a href="journey.html" class="nav-link active" role="menuitem">Dashboard</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light mode" type="button">
+          <i data-lucide="moon" class="icon-dark" aria-hidden="true"></i>
+          <i data-lucide="sun" class="icon-light" aria-hidden="true"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" type="button">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu-overlay" id="mobile-overlay" aria-hidden="true"></div>
+
+  <main class="journey-main" id="welcome-screen" aria-labelledby="welcome-heading">
+    <div class="journey-container">
+
+      <header class="welcome-header">
+        <h1 id="welcome-heading" class="welcome-greeting" aria-live="polite">Good Evening <span aria-hidden="true">&#x1F44B;</span></h1>
+        <p class="welcome-subtitle">Welcome to your journey.</p>
+        <p class="welcome-desc">Let's build a roadmap that matches your passion and your goals.</p>
+      </header>
+
+      <div class="progress-wrapper" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Form progress">
+        <div class="progress-info">
+          <span class="progress-step-label" id="progress-label">Step 1 of 6</span>
+          <span class="progress-percent" id="progress-percent">0%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progress-fill" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <form class="journey-form" id="journey-form" novalidate>
+
+        <section class="form-step active" data-step="1" aria-label="Step 1: Your name">
+          <div class="step-content">
+            <div class="step-icon-wrap">
+              <i data-lucide="user" aria-hidden="true"></i>
+            </div>
+            <h2 class="step-title">What is your name?</h2>
+            <p class="step-subtitle">We'd love to know who we're guiding.</p>
+            <div class="input-group">
+              <label for="input-name" class="input-label">Your Name</label>
+              <input
+                type="text"
+                id="input-name"
+                class="form-input"
+                placeholder="e.g. Abubakar"
+                autocomplete="given-name"
+                required
+                aria-required="true"
+              >
+              <span class="input-error" id="error-name" role="alert" aria-live="assertive"></span>
+            </div>
+            <div class="step-actions">
+              <button type="button" class="btn btn-primary btn-next" data-next="2">
+                Next
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="form-step" data-step="2" aria-label="Step 2: Your passion">
+          <div class="step-content">
+            <div class="step-icon-wrap">
+              <i data-lucide="heart" aria-hidden="true"></i>
+            </div>
+            <h2 class="step-title">What are you passionate about?</h2>
+            <p class="step-subtitle">Choose what drives you or type your own.</p>
+            <div class="input-group">
+              <label for="input-passion" class="input-label">Your Passion</label>
+              <input
+                type="text"
+                id="input-passion"
+                class="form-input"
+                placeholder="e.g. Web Development"
+                required
+                aria-required="true"
+              >
+              <span class="input-error" id="error-passion" role="alert" aria-live="assertive"></span>
+            </div>
+            <div class="suggestion-chips" role="group" aria-label="Passion suggestions">
+              <button type="button" class="chip" data-value="Programming">Programming</button>
+              <button type="button" class="chip" data-value="Medicine">Medicine</button>
+              <button type="button" class="chip" data-value="Writing">Writing</button>
+              <button type="button" class="chip" data-value="Photography">Photography</button>
+              <button type="button" class="chip" data-value="Design">Design</button>
+              <button type="button" class="chip" data-value="Business">Business</button>
+            </div>
+            <div class="step-actions">
+              <button type="button" class="btn btn-secondary btn-prev" data-prev="1">
+                <i data-lucide="arrow-left" aria-hidden="true"></i>
+                Previous
+              </button>
+              <button type="button" class="btn btn-primary btn-next" data-next="3">
+                Next
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="form-step" data-step="3" aria-label="Step 3: Your motivation">
+          <div class="step-content">
+            <div class="step-icon-wrap">
+              <i data-lucide="target" aria-hidden="true"></i>
+            </div>
+            <h2 class="step-title">Why does this matter to you?</h2>
+            <p class="step-subtitle">Select the reason that resonates most.</p>
+            <div class="radio-card-group" role="radiogroup" aria-label="Motivation options">
+              <label class="radio-card" tabindex="0">
+                <input type="radio" name="motivation" value="Career Growth" class="sr-only">
+                <div class="radio-card-inner">
+                  <i data-lucide="briefcase" aria-hidden="true"></i>
+                  <span class="radio-card-label">Career Growth</span>
+                </div>
+              </label>
+              <label class="radio-card" tabindex="0">
+                <input type="radio" name="motivation" value="Financial Freedom" class="sr-only">
+                <div class="radio-card-inner">
+                  <i data-lucide="banknote" aria-hidden="true"></i>
+                  <span class="radio-card-label">Financial Freedom</span>
+                </div>
+              </label>
+              <label class="radio-card" tabindex="0">
+                <input type="radio" name="motivation" value="Support My Family" class="sr-only">
+                <div class="radio-card-inner">
+                  <i data-lucide="heart-handshake" aria-hidden="true"></i>
+                  <span class="radio-card-label">Support My Family</span>
+                </div>
+              </label>
+              <label class="radio-card" tabindex="0">
+                <input type="radio" name="motivation" value="Build My Business" class="sr-only">
+                <div class="radio-card-inner">
+                  <i data-lucide="rocket" aria-hidden="true"></i>
+                  <span class="radio-card-label">Build My Business</span>
+                </div>
+              </label>
+              <label class="radio-card" tabindex="0">
+                <input type="radio" name="motivation" value="Personal Fulfillment" class="sr-only">
+                <div class="radio-card-inner">
+                  <i data-lucide="sparkles" aria-hidden="true"></i>
+                  <span class="radio-card-label">Personal Fulfillment</span>
+                </div>
+              </label>
+              <label class="radio-card" tabindex="0">
+                <input type="radio" name="motivation" value="Other" class="sr-only">
+                <div class="radio-card-inner">
+                  <i data-lucide="more-horizontal" aria-hidden="true"></i>
+                  <span class="radio-card-label">Other</span>
+                </div>
+              </label>
+            </div>
+            <span class="input-error" id="error-motivation" role="alert" aria-live="assertive"></span>
+            <div class="step-actions">
+              <button type="button" class="btn btn-secondary btn-prev" data-prev="2">
+                <i data-lucide="arrow-left" aria-hidden="true"></i>
+                Previous
+              </button>
+              <button type="button" class="btn btn-primary btn-next" data-next="4">
+                Next
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="form-step" data-step="4" aria-label="Step 4: Your goal">
+          <div class="step-content">
+            <div class="step-icon-wrap">
+              <i data-lucide="flag" aria-hidden="true"></i>
+            </div>
+            <h2 class="step-title">What do you want to achieve?</h2>
+            <p class="step-subtitle">Describe your goal in your own words.</p>
+            <div class="input-group">
+              <label for="input-goal" class="input-label">Your Goal</label>
+              <textarea
+                id="input-goal"
+                class="form-textarea"
+                rows="4"
+                placeholder="I want to become a Full Stack Developer."
+                required
+                aria-required="true"
+              ></textarea>
+              <span class="input-error" id="error-goal" role="alert" aria-live="assertive"></span>
+            </div>
+            <div class="step-actions">
+              <button type="button" class="btn btn-secondary btn-prev" data-prev="3">
+                <i data-lucide="arrow-left" aria-hidden="true"></i>
+                Previous
+              </button>
+              <button type="button" class="btn btn-primary btn-next" data-next="5">
+                Next
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="form-step" data-step="5" aria-label="Step 5: Your experience level">
+          <div class="step-content">
+            <div class="step-icon-wrap">
+              <i data-lucide="signal" aria-hidden="true"></i>
+            </div>
+            <h2 class="step-title">What's your current experience?</h2>
+            <p class="step-subtitle">Be honest — this helps us tailor your roadmap.</p>
+            <div class="radio-card-group experience-group" role="radiogroup" aria-label="Experience level">
+              <label class="radio-card" tabindex="0">
+                <input type="radio" name="experience" value="Beginner" class="sr-only">
+                <div class="radio-card-inner">
+                  <i data-lucide="sprout" aria-hidden="true"></i>
+                  <span class="radio-card-label">Beginner</span>
+                  <span class="radio-card-desc">Just getting started</span>
+                </div>
+              </label>
+              <label class="radio-card" tabindex="0">
+                <input type="radio" name="experience" value="Intermediate" class="sr-only">
+                <div class="radio-card-inner">
+                  <i data-lucide="trending-up" aria-hidden="true"></i>
+                  <span class="radio-card-label">Intermediate</span>
+                  <span class="radio-card-desc">Some experience under my belt</span>
+                </div>
+              </label>
+              <label class="radio-card" tabindex="0">
+                <input type="radio" name="experience" value="Advanced" class="sr-only">
+                <div class="radio-card-inner">
+                  <i data-lucide="zap" aria-hidden="true"></i>
+                  <span class="radio-card-label">Advanced</span>
+                  <span class="radio-card-desc">Experienced, looking to level up</span>
+                </div>
+              </label>
+            </div>
+            <span class="input-error" id="error-experience" role="alert" aria-live="assertive"></span>
+            <div class="step-actions">
+              <button type="button" class="btn btn-secondary btn-prev" data-prev="4">
+                <i data-lucide="arrow-left" aria-hidden="true"></i>
+                Previous
+              </button>
+              <button type="button" class="btn btn-primary btn-next" data-next="6">
+                Next
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="form-step" data-step="6" aria-label="Step 6: Weekly hours">
+          <div class="step-content">
+            <div class="step-icon-wrap">
+              <i data-lucide="clock" aria-hidden="true"></i>
+            </div>
+            <h2 class="step-title">How many hours per week?</h2>
+            <p class="step-subtitle">This helps us pace your roadmap realistically.</p>
+            <div class="slider-group">
+              <div class="slider-display">
+                <span class="slider-value" id="hours-display">10</span>
+                <span class="slider-unit">hours / week</span>
+              </div>
+              <input
+                type="range"
+                id="input-hours"
+                class="form-slider"
+                min="1"
+                max="40"
+                value="10"
+                aria-label="Hours per week"
+              >
+              <div class="slider-labels">
+                <span>1 hr</span>
+                <span>40 hrs</span>
+              </div>
+            </div>
+            <div class="step-actions">
+              <button type="button" class="btn btn-secondary btn-prev" data-prev="5">
+                <i data-lucide="arrow-left" aria-hidden="true"></i>
+                Previous
+              </button>
+              <button type="button" class="btn btn-primary btn-next" data-next="summary">
+                Review
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="form-step" data-step="summary" aria-label="Summary of your journey">
+          <div class="step-content">
+            <div class="step-icon-wrap step-icon-accent">
+              <i data-lucide="clipboard-check" aria-hidden="true"></i>
+            </div>
+            <h2 class="step-title">Here's your journey profile</h2>
+            <p class="step-subtitle">Review your answers before we generate your roadmap.</p>
+
+            <div class="summary-card">
+              <div class="summary-row">
+                <span class="summary-label">
+                  <i data-lucide="user" aria-hidden="true"></i> Name
+                </span>
+                <span class="summary-value" id="summary-name">—</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-label">
+                  <i data-lucide="heart" aria-hidden="true"></i> Passion
+                </span>
+                <span class="summary-value" id="summary-passion">—</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-label">
+                  <i data-lucide="target" aria-hidden="true"></i> Motivation
+                </span>
+                <span class="summary-value" id="summary-motivation">—</span>
+              </div>
+              <div class="summary-row summary-row-goal">
+                <span class="summary-label">
+                  <i data-lucide="flag" aria-hidden="true"></i> Goal
+                </span>
+                <span class="summary-value" id="summary-goal">—</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-label">
+                  <i data-lucide="signal" aria-hidden="true"></i> Experience
+                </span>
+                <span class="summary-value" id="summary-experience">—</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-label">
+                  <i data-lucide="clock" aria-hidden="true"></i> Hours / Week
+                </span>
+                <span class="summary-value" id="summary-hours">—</span>
+              </div>
+            </div>
+
+            <div class="step-actions step-actions-generate">
+              <button type="button" class="btn btn-secondary btn-prev" data-prev="6">
+                <i data-lucide="arrow-left" aria-hidden="true"></i>
+                Edit
+              </button>
+              <button type="button" class="btn btn-accent btn-generate" id="btn-generate">
+                <span aria-hidden="true">&#x2728;</span>
+                Generate My Roadmap
+              </button>
+            </div>
+          </div>
+        </section>
+
+      </form>
+    </div>
+  </main>
+
+  <div class="error-state" id="error-state" role="alert" aria-live="assertive" hidden>
+    <div class="error-state-card">
+      <div class="error-state-icon" aria-hidden="true">
+        <i data-lucide="alert-triangle"></i>
+      </div>
+      <h2 class="error-state-title">Something went wrong</h2>
+      <p class="error-state-message" id="error-message">Unable to generate your roadmap. Please try again.</p>
+      <div class="error-state-actions">
+        <button type="button" class="btn btn-primary" id="btn-retry">
+          <i data-lucide="refresh-cw" aria-hidden="true"></i>
+          Try Again
+        </button>
+        <a href="index.html" class="btn btn-secondary">
+          <i data-lucide="home" aria-hidden="true"></i>
+          Back to Home
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="loading-screen" id="loading-screen" role="alert" aria-live="assertive" aria-label="Generating your roadmap" hidden>
+    <div class="loading-content">
+      <div class="loading-spinner">
+        <div class="spinner-ring"></div>
+        <div class="spinner-ring spinner-ring-2"></div>
+        <div class="spinner-ring spinner-ring-3"></div>
+      </div>
+      <h2 class="loading-title">Preparing your journey...</h2>
+      <p class="loading-subtitle">Fervor Coach is getting ready.</p>
+      <div class="loading-bar-track">
+        <div class="loading-bar-fill" id="loading-bar-fill"></div>
+      </div>
+      <span class="loading-percent" id="loading-percent">0%</span>
+    </div>
+  </div>
+
+  <main class="dashboard-main" id="dashboard" hidden aria-labelledby="dashboard-heading">
+    <div class="dashboard-layout">
+
+      <aside class="sidebar" aria-label="Quick stats">
+        <div class="sidebar-card">
+          <div class="sidebar-header">
+            <i data-lucide="bar-chart-3" aria-hidden="true"></i>
+            <h3>Quick Stats</h3>
+          </div>
+          <div class="sidebar-stats">
+            <div class="stat-item">
+              <span class="stat-label">Completion</span>
+              <div class="stat-bar-wrap">
+                <div class="stat-bar" id="stat-bar" style="width: 0%"></div>
+              </div>
+              <span class="stat-value" id="stat-completion">0%</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">Current Level</span>
+              <span class="stat-value" id="stat-level">Beginner</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">Weekly Hours</span>
+              <span class="stat-value" id="stat-hours">10 hrs</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">Motivation Score</span>
+              <span class="stat-value stat-motivation" id="stat-motivation">—</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <div class="dashboard-content">
+
+        <header class="dashboard-header" id="dashboard-heading">
+          <div>
+            <h1 class="dashboard-greeting" id="dash-greeting">Good Evening <span aria-hidden="true">&#x1F44B;</span></h1>
+            <p class="dashboard-subtitle">Here's your roadmap, <span id="dash-name">Explorer</span>.</p>
+          </div>
+          <div class="dashboard-actions">
+            <button type="button" class="btn btn-secondary" id="btn-reset-progress">
+              <i data-lucide="rotate-ccw" aria-hidden="true"></i>
+              Reset Progress
+            </button>
+            <button type="button" class="btn btn-secondary" id="btn-new-journey">
+              <i data-lucide="plus-circle" aria-hidden="true"></i>
+              New Journey
+            </button>
+            <a href="index.html" class="btn btn-secondary">
+              <i data-lucide="home" aria-hidden="true"></i>
+              Home
+            </a>
+          </div>
+        </header>
+
+        <div class="stat-cards-mobile">
+          <div class="mini-stat-card">
+            <div class="mini-stat-icon streak">
+              <i data-lucide="flame" aria-hidden="true"></i>
+            </div>
+            <div class="mini-stat-info">
+              <span class="mini-stat-value" id="mobile-streak">1</span>
+              <span class="mini-stat-label">Day Streak</span>
+            </div>
+          </div>
+          <div class="mini-stat-card">
+            <div class="mini-stat-icon progress">
+              <i data-lucide="trending-up" aria-hidden="true"></i>
+            </div>
+            <div class="mini-stat-info">
+              <span class="mini-stat-value" id="mobile-progress">0%</span>
+              <span class="mini-stat-label">Progress</span>
+            </div>
+          </div>
+          <div class="mini-stat-card">
+            <div class="mini-stat-icon tasks">
+              <i data-lucide="check-circle" aria-hidden="true"></i>
+            </div>
+            <div class="mini-stat-info">
+              <span class="mini-stat-value" id="mobile-completed">0</span>
+              <span class="mini-stat-label">Completed</span>
+            </div>
+          </div>
+          <div class="mini-stat-card">
+            <div class="mini-stat-icon goal">
+              <i data-lucide="crosshair" aria-hidden="true"></i>
+            </div>
+            <div class="mini-stat-info">
+              <span class="mini-stat-value dash-goal-mini" id="mobile-goal">—</span>
+              <span class="mini-stat-label">Current Goal</span>
+            </div>
+          </div>
+        </div>
+
+        <section class="motivation-card" aria-label="Daily motivation">
+          <div class="motivation-icon" aria-hidden="true">
+            <i data-lucide="sparkles"></i>
+          </div>
+          <div class="motivation-text">
+            <span class="motivation-label">Today's Motivation</span>
+            <p class="motivation-quote">"We'll replace this with AI-generated quotes later. For now, keep going — every step counts."</p>
+          </div>
+        </section>
+
+        <section class="roadmap-section" aria-label="Your roadmap">
+          <div class="roadmap-header">
+            <h2 class="roadmap-title">Your Roadmap</h2>
+            <span class="roadmap-progress-badge" id="roadmap-badge">0% Complete</span>
+          </div>
+
+          <div class="roadmap-months" id="roadmap-months">
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <div class="modal-overlay" id="modal-overlay" hidden aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-icon" id="modal-icon-wrap" aria-hidden="true">
+        <i data-lucide="alert-triangle" id="modal-icon"></i>
+      </div>
+      <h2 class="modal-title" id="modal-title">Are you sure?</h2>
+      <p class="modal-message" id="modal-message"></p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-secondary" id="modal-cancel">Cancel</button>
+        <button type="button" class="btn btn-accent" id="modal-confirm">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top" type="button">
+    <i data-lucide="chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="js/storage.js"></script>
+  <script src="js/ai.js"></script>
+  <script src="js/journey.js"></script>
+</body>
+</html>

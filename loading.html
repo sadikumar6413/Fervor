@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#7C3AED">
+
+  <title>Fervor — Preparing Your Journey</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/loading.css">
+</head>
+<body>
+
+  <main class="loading-page" role="main" aria-label="Loading transition">
+
+    <div class="ambient" aria-hidden="true">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+
+    <div class="loading-center">
+
+      <div class="loading-logo" aria-hidden="true">
+        <span class="logo-flame">&#x1F9E0;</span>
+      </div>
+
+      <h1 class="loading-brand">Fervor</h1>
+
+      <p class="loading-tagline">Turn Your Passion Into Progress.</p>
+
+      <div class="spinner-container" aria-hidden="true">
+        <div class="spinner">
+          <div class="spinner-ring"></div>
+          <div class="spinner-ring spinner-ring-2"></div>
+          <div class="spinner-ring spinner-ring-3"></div>
+        </div>
+      </div>
+
+      <div class="status-area" aria-live="polite" aria-atomic="true">
+        <p class="status-message" id="status-message">Preparing your journey...</p>
+      </div>
+
+      <div class="load-bar-wrap" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Loading progress" id="load-bar-wrap">
+        <div class="load-bar-track">
+          <div class="load-bar-fill" id="load-bar-fill"></div>
+        </div>
+        <span class="load-bar-percent" id="load-bar-percent">0%</span>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="js/loading.js"></script>
+</body>
+</html>
